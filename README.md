@@ -277,3 +277,5 @@ For technical support or customization requests, please refer to the development
 ---
 
 **Note**: This authentication system is designed to work seamlessly with your existing .NET backend. Make sure to implement the required API endpoints and database schema before testing the frontend functionality.
+#   Q u e e n s H o t e l A P I  
+ 
